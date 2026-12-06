@@ -5,7 +5,7 @@
 
 **Yuhan Liu · Yuxuan Ou · Ruoxi Su · Mohamed Ahmed Zaki · Yunbo Long**
 
-[Quick start](#quick-start-no-gpu) · [Results](docs/PARAGEO_RESULTS.md) · [Reproduction guide](docs/PARAGEO_REPRODUCIBILITY.md) · [Research history](docs/PARAGEO_HISTORY.md) · [Citation](#citation)
+[Quick start](#quick-start-no-gpu) · [Results](docs/PARAGEO_RESULTS.md) · [Supplementary 2026](results/supplementary_2026/README.md) · [Reproduction guide](docs/PARAGEO_REPRODUCIBILITY.md) · [Research history](docs/PARAGEO_HISTORY.md) · [Citation](#citation)
 
 **Frozen speech model · Shared coordinates · Reproducible measurements**
 
@@ -46,6 +46,12 @@ For the projected representation, the within-content permutation means are **1.2
 A separate six-style CRAD discovery study reports **85.0% median cross-scenario decoding**, versus 16.7% uniform chance, and reproducible style-contrast directions. The dialogue study motivates the broader probe; its label space and scenarios differ from the 80-control calibration.
 
 **Sources:** [geometry summary](results/parageo_basis_summary.json), [six-style report](results/gate_d_strategy_geometry_report.md). The [results guide](docs/PARAGEO_RESULTS.md) maps each finding to its source and includes all generation comparisons. Current intervention results show attribute- and configuration-specific responses, rather than an established aggregate advantage over norm-matched controls.
+
+## Held-out and controlled-intervention supplement (December 2026)
+
+The [reproducibility supplement](results/supplementary_2026/README.md) contains a fixed 100-sentence train/dev/test study, five-point content-orthogonalization sweeps, K-only/V-only and centering ablations, acoustic correspondence, effective-rank sensitivity, and a frozen 680-score probability intervention. It includes the public aggregate CSV/JSON results, tests and analysis scripts, as well as the negative 360-output free-generation comparison. Run `python scripts/validate_supplementary_2026.py` to check selected released numerical summaries without a GPU.
+
+Full **scientific re-execution** requires the original audio-token and replay K/V evidence archive, which is not included in the public release; the supplement explains the exact input requirements and distinguishes summary checks from native reruns.
 
 ## Quick start (no GPU)
 
