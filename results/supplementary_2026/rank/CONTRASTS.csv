@@ -1,0 +1,3 @@
+metric,difference,ci95,role,status,defined_sentences
+margin,-2.351695523445524e-06,"[-2.663013760014609e-05, 2.2124146147224805e-05]",primary,exploratory_conditional_interval,16
+cosine,3.086224745539254e-06,null,secondary_descriptive,secondary_point_estimate_only,16

@@ -1,0 +1,4 @@
+method,lambda,same_attribute_cosine,within_family_gap,valid_contrasts,planned_contrasts,actual_rank
+pca_within_kv,0.0,0.21490313660102353,0.2636247727122652,214,240,16
+pg_lambda05_within_kv,0.5,0.21741562945965034,0.263174313614676,214,240,16
+pg_within_kv,1.0,0.226468770616015,0.2645738589472055,214,240,16

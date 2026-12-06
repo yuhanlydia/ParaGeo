@@ -1,0 +1,39 @@
+{
+  "scope": "Descriptive bank waveform ASR integrity; no post-hoc exclusion or geometry refit. ASR agreement is not a direct measure of style or naturalness.",
+  "input_sha256": "f4997153c4189207de18aea3640c4ccfc0600f9f7fc5c3fbf1955dd5e8afcdee",
+  "splits": {
+    "train": {
+      "planned": 780,
+      "statuses": {
+        "complete": 780
+      },
+      "mean_utterance_wer": 0.09192483442483443,
+      "median_utterance_wer": 0.0,
+      "nonzero_wer": 149,
+      "wer_greater_than_one": 15,
+      "empty_transcripts": 0
+    },
+    "dev": {
+      "planned": 260,
+      "statuses": {
+        "complete": 260
+      },
+      "mean_utterance_wer": 0.08758838383838384,
+      "median_utterance_wer": 0.0,
+      "nonzero_wer": 72,
+      "wer_greater_than_one": 3,
+      "empty_transcripts": 0
+    },
+    "test": {
+      "planned": 260,
+      "statuses": {
+        "complete": 260
+      },
+      "mean_utterance_wer": 0.11162393162393162,
+      "median_utterance_wer": 0.0,
+      "nonzero_wer": 62,
+      "wer_greater_than_one": 6,
+      "empty_transcripts": 0
+    }
+  }
+}
