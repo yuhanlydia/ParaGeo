@@ -1,0 +1,90 @@
+{
+  "utc": "2026-12-03T22:28:27.675411+00:00",
+  "arms": {
+    "N": {
+      "generation": "120 unique complete, source SHA matches local raw backup",
+      "decode": "120 unique complete, source SHA matches local raw backup",
+      "asr": "120 unique complete, source SHA matches local raw backup",
+      "acoustics": "120 unique complete, source SHA matches local raw backup",
+      "waveforms": {
+        "sha_matches": 120,
+        "nonfinite_samples": 0,
+        "full_scale_samples": 0
+      },
+      "f0_status": {
+        "measured": 120
+      }
+    },
+    "N_parageo": {
+      "generation": "120 unique complete, source SHA matches local raw backup",
+      "decode": "120 unique complete, source SHA matches local raw backup",
+      "asr": "120 unique complete, source SHA matches local raw backup",
+      "acoustics": "120 unique complete, source SHA matches local raw backup",
+      "waveforms": {
+        "sha_matches": 120,
+        "nonfinite_samples": 0,
+        "full_scale_samples": 0
+      },
+      "f0_status": {
+        "measured": 120
+      }
+    },
+    "N_pca": {
+      "generation": "120 unique complete, source SHA matches local raw backup",
+      "decode": "120 unique complete, source SHA matches local raw backup",
+      "asr": "120 unique complete, source SHA matches local raw backup",
+      "acoustics": "120 unique complete, source SHA matches local raw backup",
+      "waveforms": {
+        "sha_matches": 120,
+        "nonfinite_samples": 0,
+        "full_scale_samples": 0
+      },
+      "f0_status": {
+        "measured": 120
+      }
+    },
+    "N_full": {
+      "generation": "120 unique complete, source SHA matches local raw backup",
+      "decode": "120 unique complete, source SHA matches local raw backup",
+      "asr": "120 unique complete, source SHA matches local raw backup",
+      "acoustics": "120 unique complete, source SHA matches local raw backup",
+      "waveforms": {
+        "sha_matches": 120,
+        "nonfinite_samples": 0,
+        "full_scale_samples": 0
+      },
+      "f0_status": {
+        "measured": 120
+      }
+    },
+    "N_random": {
+      "generation": "120 unique complete, source SHA matches local raw backup",
+      "decode": "120 unique complete, source SHA matches local raw backup",
+      "asr": "120 unique complete, source SHA matches local raw backup",
+      "acoustics": "120 unique complete, source SHA matches local raw backup",
+      "waveforms": {
+        "sha_matches": 120,
+        "nonfinite_samples": 0,
+        "full_scale_samples": 0
+      },
+      "f0_status": {
+        "measured": 120
+      }
+    },
+    "P": {
+      "generation": "120 unique complete, source SHA matches local raw backup",
+      "decode": "120 unique complete, source SHA matches local raw backup",
+      "asr": "120 unique complete, source SHA matches local raw backup",
+      "acoustics": "120 unique complete, source SHA matches local raw backup",
+      "waveforms": {
+        "sha_matches": 120,
+        "nonfinite_samples": 0,
+        "full_scale_samples": 0
+      },
+      "f0_status": {
+        "measured": 120
+      }
+    }
+  },
+  "scope": "Independent local raw-manifest hashes against final quality audit; complete panel/status and waveform diagnostics. Does not assert efficacy."
+}

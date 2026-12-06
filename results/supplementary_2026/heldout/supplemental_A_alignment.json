@@ -1,0 +1,3075 @@
+{
+  "claim_limit": "cross-content association, not semantic purity, causal controllability, or independent classifier accuracy",
+  "exposure_eligibility": "must be bound by the caller's pre-evaluation exposure record",
+  "families": [
+    "Emotion",
+    "Emotion",
+    "Emotion",
+    "Emotion",
+    "Pace",
+    "Pace",
+    "Pitch",
+    "Pitch",
+    "Timbre",
+    "Timbre",
+    "Volume",
+    "Volume"
+  ],
+  "methods": {
+    "full": {
+      "basis_dimension": 3072,
+      "metrics": {
+        "ambient_margin": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.3428972432189385,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "cosine_ambient": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.2801979896343531,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "cosine_projected": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.2801979896343531,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "energy_retention": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 1.0,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "within_family_margin": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.3428972432189385,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        }
+      },
+      "per_attribute": {
+        "Emotion::angry emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.29814259841645185
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.32449777367603544
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.32449777367603544
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 1.0
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.29814259841645185
+          }
+        },
+        "Emotion::fearful emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.21842416535841874
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.39713870025976705
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.39713870025976705
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 1.0
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.21842416535841874
+          }
+        },
+        "Emotion::happy emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.06134093910177883
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.08795113923395365
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.08795113923395365
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 1.0
+          },
+          "template_status": "defined",
+          "training_pairs": 51,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.06134093910177883
+          }
+        },
+        "Emotion::sad emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.3041287855845492
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.3992423623439454
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.3992423623439454
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 1.0
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.3041287855845492
+          }
+        },
+        "Pace::fast pace": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.7016750068048854
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.37997890102121556
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.37997890102121556
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 1.0
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.7016750068048854
+          }
+        },
+        "Pace::slow pace": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 1.1756445281688166
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.6603679697662108
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.6603679697662108
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 1.0
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 1.1756445281688166
+          }
+        },
+        "Pitch::high pitch": {
+          "ambient_margin": {
+            "defined_contents": 16,
+            "mean": 0.2171161160227862
+          },
+          "cosine_ambient": {
+            "defined_contents": 16,
+            "mean": 0.18855274008086786
+          },
+          "cosine_projected": {
+            "defined_contents": 16,
+            "mean": 0.18855274008086786
+          },
+          "energy_retention": {
+            "defined_contents": 16,
+            "mean": 1.0
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 16,
+            "mean": 0.2171161160227862
+          }
+        },
+        "Pitch::low pitch": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.07861609908437575
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.15217315639643544
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.15217315639643544
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 1.0
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.07861609908437575
+          }
+        },
+        "Timbre::bright timbre": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.004341040170143237
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": -0.039040180247272176
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": -0.039040180247272176
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 1.0
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.004341040170143237
+          }
+        },
+        "Timbre::hoarse timbre": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.48877246055144813
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.30877882179268556
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.30877882179268556
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 1.0
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.48877246055144813
+          }
+        },
+        "Volume::loudly volume": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.2986895831404144
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.2619526065160895
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.2619526065160895
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 1.0
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.2986895831404144
+          }
+        },
+        "Volume::quietly volume": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.26787559622319257
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.24078188477230336
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.24078188477230336
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 1.0
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.26787559622319257
+          }
+        }
+      },
+      "reason_counts_ambient": {
+        "defined": 214,
+        "missing_or_nonfinite_test_contrast": 26
+      },
+      "reason_counts_projected": {
+        "defined": 214,
+        "missing_or_nonfinite_test_contrast": 26
+      }
+    },
+    "parageo_r16": {
+      "basis_dimension": 16,
+      "metrics": {
+        "ambient_margin": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.2626504692355586,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "cosine_ambient": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.22808332760280722,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "cosine_projected": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.41803609898584076,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "energy_retention": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.2777297687507637,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "within_family_margin": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.4831902867008366,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        }
+      },
+      "per_attribute": {
+        "Emotion::angry emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.22094799621477965
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.2776288160306204
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.502971510599697
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.29287545470750864
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.4055525569561571
+          }
+        },
+        "Emotion::fearful emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.21168670095849607
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.340517028774022
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.6112546542292923
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.31126227128301975
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.3794662591479964
+          }
+        },
+        "Emotion::happy emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.07787740880494715
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.09844618612744317
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.21134537388056554
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.25832951260383985
+          },
+          "template_status": "defined",
+          "training_pairs": 51,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.16724166545036004
+          }
+        },
+        "Emotion::sad emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.29720137704987415
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.3388420310681565
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.5893309004853035
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.32110514123288836
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.5187832534286352
+          }
+        },
+        "Pace::fast pace": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.43249450026952135
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.2596491872963307
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.5203254097455441
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.27044198575617057
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.8654835872872034
+          }
+        },
+        "Pace::slow pace": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.7446329886274561
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.45698654037035297
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.7755696710584903
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.35013655403146055
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 1.2625685325521543
+          }
+        },
+        "Pitch::high pitch": {
+          "ambient_margin": {
+            "defined_contents": 16,
+            "mean": 0.13010903597562265
+          },
+          "cosine_ambient": {
+            "defined_contents": 16,
+            "mean": 0.14150213342348097
+          },
+          "cosine_projected": {
+            "defined_contents": 16,
+            "mean": 0.28485407499669957
+          },
+          "energy_retention": {
+            "defined_contents": 16,
+            "mean": 0.22971799597137663
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 16,
+            "mean": 0.2642922567238449
+          }
+        },
+        "Pitch::low pitch": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.10581431642785398
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.13924235535898197
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.2737216127496731
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.2716740727599983
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.21214655942740132
+          }
+        },
+        "Timbre::bright timbre": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.0306620787480311
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.004467696065416563
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": -0.012573876943843796
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.19507287929839265
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.02978543774736047
+          }
+        },
+        "Timbre::hoarse timbre": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.3962964950580368
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.23488938044512656
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.45065659709689093
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.26661896171580685
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.7555029327484453
+          }
+        },
+        "Volume::loudly volume": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.2475421795523022
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.21770098463497167
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.40656673797210036
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.28246550829528977
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.4672596505665513
+          }
+        },
+        "Volume::quietly volume": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.2565405531397826
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.2271275916387836
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.40241052195967664
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.2830568873534131
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.47020074837392895
+          }
+        }
+      },
+      "reason_counts_ambient": {
+        "defined": 214,
+        "missing_or_nonfinite_test_contrast": 26
+      },
+      "reason_counts_projected": {
+        "defined": 214,
+        "missing_or_nonfinite_test_contrast": 26
+      }
+    },
+    "parageo_r32": {
+      "basis_dimension": 32,
+      "metrics": {
+        "ambient_margin": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.26783415240846764,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "cosine_ambient": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.23240310852185309,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "cosine_projected": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.39556240771521667,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "energy_retention": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.32775702737699225,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "within_family_margin": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.4588886228370941,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        }
+      },
+      "per_attribute": {
+        "Emotion::angry emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.22660737891753957
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.2799453161889701
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.4651603781940602
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.34329423037898366
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.3816830074628346
+          }
+        },
+        "Emotion::fearful emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.21744242536572797
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.3430059895617437
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.5710549550254329
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.3615238953483651
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.362277057788806
+          }
+        },
+        "Emotion::happy emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.08046297053218593
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.10146912986748831
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.18706352459644363
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.31296037016989275
+          },
+          "template_status": "defined",
+          "training_pairs": 51,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.14799424017272497
+          }
+        },
+        "Emotion::sad emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.2956779726972845
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.3387040392912115
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.5568399321361633
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.36388862298276625
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.48907540705461927
+          }
+        },
+        "Pace::fast pace": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.43437623996032015
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.26395901286601814
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.48700405885219467
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.3119384099293055
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.8048723687776805
+          }
+        },
+        "Pace::slow pace": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.741287569218491
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.4570310877902249
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.7388612002180436
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.38500263608144264
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 1.198569290824124
+          }
+        },
+        "Pitch::high pitch": {
+          "ambient_margin": {
+            "defined_contents": 16,
+            "mean": 0.16463446262716014
+          },
+          "cosine_ambient": {
+            "defined_contents": 16,
+            "mean": 0.16273574077836658
+          },
+          "cosine_projected": {
+            "defined_contents": 16,
+            "mean": 0.2948581449807214
+          },
+          "energy_retention": {
+            "defined_contents": 16,
+            "mean": 0.29453159373251364
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 16,
+            "mean": 0.30239465598286086
+          }
+        },
+        "Pitch::low pitch": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.11284485597571894
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.14264315054910423
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.25420185140360196
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.32621429156645254
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.20199877513688622
+          }
+        },
+        "Timbre::bright timbre": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.02933962536499414
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.006461372971179484
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.004030876701712615
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.25438015263120656
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.03845973713762419
+          }
+        },
+        "Timbre::hoarse timbre": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.3970714681325628
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.23860115807007856
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.4198981244639223
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.31345863104005856
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.6982770721868693
+          }
+        },
+        "Volume::loudly volume": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.2514190921773026
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.22044315978416737
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.38040194915526143
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.3327652703676204
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.4347111009496407
+          }
+        },
+        "Volume::quietly volume": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.2628457679323235
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.23383814454368407
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.38737389685504237
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.33312622429529903
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.44635076057045925
+          }
+        }
+      },
+      "reason_counts_ambient": {
+        "defined": 214,
+        "missing_or_nonfinite_test_contrast": 26
+      },
+      "reason_counts_projected": {
+        "defined": 214,
+        "missing_or_nonfinite_test_contrast": 26
+      }
+    },
+    "parageo_r4": {
+      "basis_dimension": 4,
+      "metrics": {
+        "ambient_margin": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.2669121659125478,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "cosine_ambient": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.18475260121051204,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "cosine_projected": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.47589367898018087,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "energy_retention": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.1454110010026992,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "within_family_margin": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.673501318670485,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        }
+      },
+      "per_attribute": {
+        "Emotion::angry emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.17981991051954047
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.1370098788194298
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.4808260226612734
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.10350040393188521
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.635245647355967
+          }
+        },
+        "Emotion::fearful emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.25736054714973045
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.24741055328744663
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.7028590090732334
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.13540643755481555
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.7615572532015119
+          }
+        },
+        "Emotion::happy emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.04549195387739216
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.047611780564496414
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.170087694313784
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.13512080143301425
+          },
+          "template_status": "defined",
+          "training_pairs": 51,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.14218100461289676
+          }
+        },
+        "Emotion::sad emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.3105613863948786
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.3168138014890143
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.6875340698093911
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.19351124327834351
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.6802297645712194
+          }
+        },
+        "Pace::fast pace": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.41209881879138405
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.20785469744576798
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.6498831769430748
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.14139920702566097
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 1.2899851087740202
+          }
+        },
+        "Pace::slow pace": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.8658179597042951
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.43291901150885226
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.8862881283142096
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.24509936082453912
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 1.76488890308607
+          }
+        },
+        "Pitch::high pitch": {
+          "ambient_margin": {
+            "defined_contents": 16,
+            "mean": 0.07326390867018928
+          },
+          "cosine_ambient": {
+            "defined_contents": 16,
+            "mean": 0.08401210800318848
+          },
+          "cosine_projected": {
+            "defined_contents": 16,
+            "mean": 0.1937079708722077
+          },
+          "energy_retention": {
+            "defined_contents": 16,
+            "mean": 0.10660442614537011
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 16,
+            "mean": 0.1532992591621234
+          }
+        },
+        "Pitch::low pitch": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.017015814541745944
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.12575026366566858
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.3789802717572856
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.1558405144825025
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.07579073044439634
+          }
+        },
+        "Timbre::bright timbre": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.02953694338057909
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.006311253746296503
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": -0.05097995378366592
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.08684368687294057
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": -0.07869144541259018
+          }
+        },
+        "Timbre::hoarse timbre": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.4052477011559813
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.2258532656177417
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.6170769033640433
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.14423548587898355
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 1.098130696325586
+          }
+        },
+        "Volume::loudly volume": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.24097867977678888
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.16053252620356656
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.426397082992813
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.1328758519336242
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.6106681601457659
+          }
+        },
+        "Volume::quietly volume": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.36575236698806785
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.22495207417467503
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.5680637714445211
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.1644945926707107
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.9487307417788544
+          }
+        }
+      },
+      "reason_counts_ambient": {
+        "defined": 214,
+        "missing_or_nonfinite_test_contrast": 26
+      },
+      "reason_counts_projected": {
+        "defined": 214,
+        "missing_or_nonfinite_test_contrast": 26
+      }
+    },
+    "parageo_r8": {
+      "basis_dimension": 8,
+      "metrics": {
+        "ambient_margin": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.26580503538353434,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "cosine_ambient": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.21864148909943215,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "cosine_projected": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.45780348507035845,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "energy_retention": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.21748950760101693,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "within_family_margin": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.5523020993623395,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        }
+      },
+      "per_attribute": {
+        "Emotion::angry emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.2092871775795622
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.24521804137236888
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.5323447989692371
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.2123263937775945
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.46283018721227376
+          }
+        },
+        "Emotion::fearful emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.18937980144674826
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.3065650819101372
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.6487477823300908
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.23008833426579547
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.40559878352856626
+          }
+        },
+        "Emotion::happy emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.07731216177635897
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.08924666623788036
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.22455849985364484
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.20293316561551605
+          },
+          "template_status": "defined",
+          "training_pairs": 51,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.19245568909566313
+          }
+        },
+        "Emotion::sad emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.30425653564940125
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.3183298871661744
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.6146524378824363
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.25846008874329296
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.5901069556281124
+          }
+        },
+        "Pace::fast pace": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.4358923098509779
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.24780118876925922
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.5739258933863769
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.21794052425364893
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 1.0076690356991576
+          }
+        },
+        "Pace::slow pace": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.8065268478815815
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.4433824057717475
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.8118302376065271
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.3015349392306202
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 1.48048513208134
+          }
+        },
+        "Pitch::high pitch": {
+          "ambient_margin": {
+            "defined_contents": 16,
+            "mean": 0.11769492526527149
+          },
+          "cosine_ambient": {
+            "defined_contents": 16,
+            "mean": 0.1423614839372417
+          },
+          "cosine_projected": {
+            "defined_contents": 16,
+            "mean": 0.333925940723715
+          },
+          "energy_retention": {
+            "defined_contents": 16,
+            "mean": 0.1723645705810073
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 16,
+            "mean": 0.28226200548552804
+          }
+        },
+        "Pitch::low pitch": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.0940024205302114
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.12894820953788405
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.303827601763667
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.2152265019280311
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.22370716920272996
+          }
+        },
+        "Timbre::bright timbre": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.0340102078075337
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.006881421119363123
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": -0.015499297535474157
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.13728629014901614
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.006756378229629138
+          }
+        },
+        "Timbre::hoarse timbre": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.4039662959610194
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.2366850842118187
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.5228234742986875
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.20573172931470549
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.879555356472522
+          }
+        },
+        "Volume::loudly volume": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.24719006085831335
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.21734054717827045
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.4523642865980665
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.22677551161256618
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.5253981401327612
+          }
+        },
+        "Volume::quietly volume": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.27014167999543287
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.24093785198104023
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.4901401649673264
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.22920604174040912
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.5708003595797908
+          }
+        }
+      },
+      "reason_counts_ambient": {
+        "defined": 214,
+        "missing_or_nonfinite_test_contrast": 26
+      },
+      "reason_counts_projected": {
+        "defined": 214,
+        "missing_or_nonfinite_test_contrast": 26
+      }
+    },
+    "pca_r16": {
+      "basis_dimension": 16,
+      "metrics": {
+        "ambient_margin": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.3422057325753276,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "cosine_ambient": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.27886083222259256,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "cosine_projected": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.3838380641704348,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "energy_retention": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.49703791278447484,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "within_family_margin": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.4641589115072826,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        }
+      },
+      "per_attribute": {
+        "Emotion::angry emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.29138944065019606
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.3248876521018616
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.46624093449761994
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.4973305303327794
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.4185855819580064
+          }
+        },
+        "Emotion::fearful emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.20673697804321473
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.39856485847629936
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.5737376740687632
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.4986629817802945
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.2979451114165416
+          }
+        },
+        "Emotion::happy emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.05905027964076613
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.08502356707981368
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.1562184583160987
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.4472473670270359
+          },
+          "template_status": "defined",
+          "training_pairs": 51,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.10684637289842301
+          }
+        },
+        "Emotion::sad emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.3027975360188272
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.400052525134308
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.5420422154337226
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.5353576566891157
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.4144143308315959
+          }
+        },
+        "Pace::fast pace": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.7090776212248584
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.38469067661076317
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.5506593773977047
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.5143096027547656
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 1.0136099906092069
+          }
+        },
+        "Pace::slow pace": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 1.1920405108714784
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.6615414349931743
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.8064860576368839
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.6738740887398923
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 1.4522452060793285
+          }
+        },
+        "Pitch::high pitch": {
+          "ambient_margin": {
+            "defined_contents": 16,
+            "mean": 0.19642773744116868
+          },
+          "cosine_ambient": {
+            "defined_contents": 16,
+            "mean": 0.17343638011789028
+          },
+          "cosine_projected": {
+            "defined_contents": 16,
+            "mean": 0.24356492055695658
+          },
+          "energy_retention": {
+            "defined_contents": 16,
+            "mean": 0.4587735993408357
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 16,
+            "mean": 0.26725141115148043
+          }
+        },
+        "Pitch::low pitch": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.06726137259449981
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.15628958522021633
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.23959358773652076
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.47090409267914857
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.11758660468908028
+          }
+        },
+        "Timbre::bright timbre": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": -0.0025344629926149775
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": -0.049035304141542904
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": -0.09053604539267772
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.36506082814900964
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": -0.035226701316807156
+          }
+        },
+        "Timbre::hoarse timbre": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.5167558397904228
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.3085574944130358
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.4324653234637401
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.5141946395679031
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.7145712479969397
+          }
+        },
+        "Volume::loudly volume": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.2980252089642981
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.2627408855817177
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.36958396858073667
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.4794364282530018
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.43331455576752015
+          }
+        },
+        "Volume::quietly volume": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.269440728656816
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.2395802310835736
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.3160002977491476
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.509303138099916
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.3687632260060758
+          }
+        }
+      },
+      "reason_counts_ambient": {
+        "defined": 214,
+        "missing_or_nonfinite_test_contrast": 26
+      },
+      "reason_counts_projected": {
+        "defined": 214,
+        "missing_or_nonfinite_test_contrast": 26
+      }
+    },
+    "random_r16": {
+      "basis_dimension": 16,
+      "metrics": {
+        "ambient_margin": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.025721179424136025,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "cosine_ambient": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.0206999378589338,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "cosine_projected": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.302237075428389,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "energy_retention": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.004721753825173482,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        },
+        "within_family_margin": {
+          "defined_cells": 214,
+          "fixed_attribute_macro": 0.3799708401187161,
+          "planned_cells": 240,
+          "required_attributes": 12,
+          "supported_attributes": 12
+        }
+      },
+      "per_attribute": {
+        "Emotion::angry emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.02200024543976781
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.020591494082498715
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.2888288343658649
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.004797458615775705
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.3169116057249945
+          }
+        },
+        "Emotion::fearful emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.018731768311918827
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.0319137989886533
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.45242046263004987
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.004691033728831685
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.2637276526472847
+          }
+        },
+        "Emotion::happy emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.007057931132948796
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.006285612939644202
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.10043625587368771
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.004382426567757217
+          },
+          "template_status": "defined",
+          "training_pairs": 51,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.10363845720869075
+          }
+        },
+        "Emotion::sad emotion": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.03000505213498202
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.03826699296857182
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.5076602677795388
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.005721343774823423
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.40612049768781283
+          }
+        },
+        "Pace::fast pace": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.04255782522161254
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.021974498316253806
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.32705647975642094
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.0048613045196193826
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.6395243829039077
+          }
+        },
+        "Pace::slow pace": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.0725825300896773
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.04040188596124852
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.6110424523306801
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.0044354310532168295
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 1.0934940395961907
+          }
+        },
+        "Pitch::high pitch": {
+          "ambient_margin": {
+            "defined_contents": 16,
+            "mean": 0.006258051241929015
+          },
+          "cosine_ambient": {
+            "defined_contents": 16,
+            "mean": 0.006674755479903968
+          },
+          "cosine_projected": {
+            "defined_contents": 16,
+            "mean": 0.08678253259093024
+          },
+          "energy_retention": {
+            "defined_contents": 16,
+            "mean": 0.004841097472885988
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 16,
+            "mean": 0.08158228060598666
+          }
+        },
+        "Pitch::low pitch": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.006716918293682327
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.007774150757101563
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.12514380260917388
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.004829925491897452
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.09707645920353755
+          }
+        },
+        "Timbre::bright timbre": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.00849192048106902
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.006855758733398986
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.11579125322169517
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.004827321108590773
+          },
+          "template_status": "defined",
+          "training_pairs": 54,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.15109595037105164
+          }
+        },
+        "Timbre::hoarse timbre": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.032494911307615656
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.024116107808611134
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.37615130389117385
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.004217960000269225
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.5162231800138487
+          }
+        },
+        "Volume::loudly volume": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.033887058861063926
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.02572660120313724
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.3783124104761683
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.004568574865090638
+          },
+          "template_status": "defined",
+          "training_pairs": 53,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.48387836945005336
+          }
+        },
+        "Volume::quietly volume": {
+          "ambient_margin": {
+            "defined_contents": 18,
+            "mean": 0.02786994057336506
+          },
+          "cosine_ambient": {
+            "defined_contents": 18,
+            "mean": 0.017817597068182357
+          },
+          "cosine_projected": {
+            "defined_contents": 18,
+            "mean": 0.2572188496152844
+          },
+          "energy_retention": {
+            "defined_contents": 18,
+            "mean": 0.004487168703323468
+          },
+          "template_status": "defined",
+          "training_pairs": 55,
+          "within_family_margin": {
+            "defined_contents": 18,
+            "mean": 0.40637720601123445
+          }
+        }
+      },
+      "reason_counts_ambient": {
+        "defined": 214,
+        "missing_or_nonfinite_test_contrast": 26
+      },
+      "reason_counts_projected": {
+        "defined": 214,
+        "missing_or_nonfinite_test_contrast": 26
+      }
+    }
+  },
+  "names": [
+    "Emotion::angry emotion",
+    "Emotion::fearful emotion",
+    "Emotion::happy emotion",
+    "Emotion::sad emotion",
+    "Pace::fast pace",
+    "Pace::slow pace",
+    "Pitch::high pitch",
+    "Pitch::low pitch",
+    "Timbre::bright timbre",
+    "Timbre::hoarse timbre",
+    "Volume::loudly volume",
+    "Volume::quietly volume"
+  ],
+  "parageo_minus_comparator": {
+    "full": {
+      "common_cells_secondary": {
+        "defined_cells": 214,
+        "paired_macro_delta": 0.1402930434818981,
+        "per_attribute": {
+          "Emotion::angry emotion": {
+            "defined_contents": 18,
+            "delta": 0.10740995853970527
+          },
+          "Emotion::fearful emotion": {
+            "defined_contents": 18,
+            "delta": 0.16104209378957765
+          },
+          "Emotion::happy emotion": {
+            "defined_contents": 18,
+            "delta": 0.10590072634858123
+          },
+          "Emotion::sad emotion": {
+            "defined_contents": 18,
+            "delta": 0.2146544678440861
+          },
+          "Pace::fast pace": {
+            "defined_contents": 18,
+            "delta": 0.16380858048231806
+          },
+          "Pace::slow pace": {
+            "defined_contents": 18,
+            "delta": 0.08692400438333747
+          },
+          "Pitch::high pitch": {
+            "defined_contents": 16,
+            "delta": 0.0471761407010587
+          },
+          "Pitch::low pitch": {
+            "defined_contents": 18,
+            "delta": 0.1335304603430256
+          },
+          "Timbre::bright timbre": {
+            "defined_contents": 18,
+            "delta": 0.025444397577217233
+          },
+          "Timbre::hoarse timbre": {
+            "defined_contents": 18,
+            "delta": 0.26673047219699675
+          },
+          "Volume::loudly volume": {
+            "defined_contents": 18,
+            "delta": 0.1685700674261369
+          },
+          "Volume::quietly volume": {
+            "defined_contents": 18,
+            "delta": 0.2023251521507364
+          }
+        },
+        "scope": "common method-defined cells; partial sentences retained; no label dropping"
+      },
+      "common_complete_contents": {
+        "content_ids": [
+          "test:cal:00",
+          "test:cal:01",
+          "test:cal:02",
+          "test:cal:03",
+          "test:cal:04",
+          "test:cal:07",
+          "test:cal:08",
+          "test:cal:09",
+          "test:cal:10",
+          "test:cal:11",
+          "test:cal:12",
+          "test:cal:13",
+          "test:cal:14",
+          "test:cal:15",
+          "test:cal:16",
+          "test:cal:18"
+        ],
+        "count": 16,
+        "defined_cells": 192,
+        "excluded_content_ids": [
+          "test:cal:05",
+          "test:cal:06",
+          "test:cal:17",
+          "test:cal:19"
+        ],
+        "paired_macro_delta": 0.14139495478283126,
+        "scope": "conditional on all fixed attributes defined in both methods"
+      },
+      "direction": "parageo_r16 minus full",
+      "metric": "within_family_margin",
+      "planned_attributes": [
+        "Emotion::angry emotion",
+        "Emotion::fearful emotion",
+        "Emotion::happy emotion",
+        "Emotion::sad emotion",
+        "Pace::fast pace",
+        "Pace::slow pace",
+        "Pitch::high pitch",
+        "Pitch::low pitch",
+        "Timbre::bright timbre",
+        "Timbre::hoarse timbre",
+        "Volume::loudly volume",
+        "Volume::quietly volume"
+      ],
+      "planned_source_contents": 20,
+      "primary_supplementary_comparison": false
+    },
+    "parageo_r32": {
+      "common_cells_secondary": {
+        "defined_cells": 214,
+        "paired_macro_delta": 0.02430166386374241,
+        "per_attribute": {
+          "Emotion::angry emotion": {
+            "defined_contents": 18,
+            "delta": 0.0238695494933225
+          },
+          "Emotion::fearful emotion": {
+            "defined_contents": 18,
+            "delta": 0.017189201359190494
+          },
+          "Emotion::happy emotion": {
+            "defined_contents": 18,
+            "delta": 0.019247425277635108
+          },
+          "Emotion::sad emotion": {
+            "defined_contents": 18,
+            "delta": 0.029707846374016102
+          },
+          "Pace::fast pace": {
+            "defined_contents": 18,
+            "delta": 0.060611218509522745
+          },
+          "Pace::slow pace": {
+            "defined_contents": 18,
+            "delta": 0.06399924172803038
+          },
+          "Pitch::high pitch": {
+            "defined_contents": 16,
+            "delta": -0.03810239925901596
+          },
+          "Pitch::low pitch": {
+            "defined_contents": 18,
+            "delta": 0.01014778429051514
+          },
+          "Timbre::bright timbre": {
+            "defined_contents": 18,
+            "delta": -0.008674299390263712
+          },
+          "Timbre::hoarse timbre": {
+            "defined_contents": 18,
+            "delta": 0.05722586056157578
+          },
+          "Volume::loudly volume": {
+            "defined_contents": 18,
+            "delta": 0.03254854961691045
+          },
+          "Volume::quietly volume": {
+            "defined_contents": 18,
+            "delta": 0.023849987803469846
+          }
+        },
+        "scope": "common method-defined cells; partial sentences retained; no label dropping"
+      },
+      "common_complete_contents": {
+        "content_ids": [
+          "test:cal:00",
+          "test:cal:01",
+          "test:cal:02",
+          "test:cal:03",
+          "test:cal:04",
+          "test:cal:07",
+          "test:cal:08",
+          "test:cal:09",
+          "test:cal:10",
+          "test:cal:11",
+          "test:cal:12",
+          "test:cal:13",
+          "test:cal:14",
+          "test:cal:15",
+          "test:cal:16",
+          "test:cal:18"
+        ],
+        "count": 16,
+        "defined_cells": 192,
+        "excluded_content_ids": [
+          "test:cal:05",
+          "test:cal:06",
+          "test:cal:17",
+          "test:cal:19"
+        ],
+        "paired_macro_delta": 0.02411298755959987,
+        "scope": "conditional on all fixed attributes defined in both methods"
+      },
+      "direction": "parageo_r16 minus parageo_r32",
+      "metric": "within_family_margin",
+      "planned_attributes": [
+        "Emotion::angry emotion",
+        "Emotion::fearful emotion",
+        "Emotion::happy emotion",
+        "Emotion::sad emotion",
+        "Pace::fast pace",
+        "Pace::slow pace",
+        "Pitch::high pitch",
+        "Pitch::low pitch",
+        "Timbre::bright timbre",
+        "Timbre::hoarse timbre",
+        "Volume::loudly volume",
+        "Volume::quietly volume"
+      ],
+      "planned_source_contents": 20,
+      "primary_supplementary_comparison": false
+    },
+    "parageo_r4": {
+      "common_cells_secondary": {
+        "defined_cells": 214,
+        "paired_macro_delta": -0.19031103196964852,
+        "per_attribute": {
+          "Emotion::angry emotion": {
+            "defined_contents": 18,
+            "delta": -0.22969309039980987
+          },
+          "Emotion::fearful emotion": {
+            "defined_contents": 18,
+            "delta": -0.3820909940535155
+          },
+          "Emotion::happy emotion": {
+            "defined_contents": 18,
+            "delta": 0.025060660837463323
+          },
+          "Emotion::sad emotion": {
+            "defined_contents": 18,
+            "delta": -0.16144651114258413
+          },
+          "Pace::fast pace": {
+            "defined_contents": 18,
+            "delta": -0.4245015214868169
+          },
+          "Pace::slow pace": {
+            "defined_contents": 18,
+            "delta": -0.5023203705339155
+          },
+          "Pitch::high pitch": {
+            "defined_contents": 16,
+            "delta": 0.11099299756172147
+          },
+          "Pitch::low pitch": {
+            "defined_contents": 18,
+            "delta": 0.136355828983005
+          },
+          "Timbre::bright timbre": {
+            "defined_contents": 18,
+            "delta": 0.10847688315995066
+          },
+          "Timbre::hoarse timbre": {
+            "defined_contents": 18,
+            "delta": -0.34262776357714103
+          },
+          "Volume::loudly volume": {
+            "defined_contents": 18,
+            "delta": -0.1434085095792146
+          },
+          "Volume::quietly volume": {
+            "defined_contents": 18,
+            "delta": -0.4785299934049252
+          }
+        },
+        "scope": "common method-defined cells; partial sentences retained; no label dropping"
+      },
+      "common_complete_contents": {
+        "content_ids": [
+          "test:cal:00",
+          "test:cal:01",
+          "test:cal:02",
+          "test:cal:03",
+          "test:cal:04",
+          "test:cal:07",
+          "test:cal:08",
+          "test:cal:09",
+          "test:cal:10",
+          "test:cal:11",
+          "test:cal:12",
+          "test:cal:13",
+          "test:cal:14",
+          "test:cal:15",
+          "test:cal:16",
+          "test:cal:18"
+        ],
+        "count": 16,
+        "defined_cells": 192,
+        "excluded_content_ids": [
+          "test:cal:05",
+          "test:cal:06",
+          "test:cal:17",
+          "test:cal:19"
+        ],
+        "paired_macro_delta": -0.18920239936687086,
+        "scope": "conditional on all fixed attributes defined in both methods"
+      },
+      "direction": "parageo_r16 minus parageo_r4",
+      "metric": "within_family_margin",
+      "planned_attributes": [
+        "Emotion::angry emotion",
+        "Emotion::fearful emotion",
+        "Emotion::happy emotion",
+        "Emotion::sad emotion",
+        "Pace::fast pace",
+        "Pace::slow pace",
+        "Pitch::high pitch",
+        "Pitch::low pitch",
+        "Timbre::bright timbre",
+        "Timbre::hoarse timbre",
+        "Volume::loudly volume",
+        "Volume::quietly volume"
+      ],
+      "planned_source_contents": 20,
+      "primary_supplementary_comparison": false
+    },
+    "parageo_r8": {
+      "common_cells_secondary": {
+        "defined_cells": 214,
+        "paired_macro_delta": -0.06911181266150297,
+        "per_attribute": {
+          "Emotion::angry emotion": {
+            "defined_contents": 18,
+            "delta": -0.05727763025611653
+          },
+          "Emotion::fearful emotion": {
+            "defined_contents": 18,
+            "delta": -0.026132524380569927
+          },
+          "Emotion::happy emotion": {
+            "defined_contents": 18,
+            "delta": -0.025214023645303046
+          },
+          "Emotion::sad emotion": {
+            "defined_contents": 18,
+            "delta": -0.07132370219947709
+          },
+          "Pace::fast pace": {
+            "defined_contents": 18,
+            "delta": -0.1421854484119542
+          },
+          "Pace::slow pace": {
+            "defined_contents": 18,
+            "delta": -0.21791659952918552
+          },
+          "Pitch::high pitch": {
+            "defined_contents": 16,
+            "delta": -0.017969748761683155
+          },
+          "Pitch::low pitch": {
+            "defined_contents": 18,
+            "delta": -0.011560609775328612
+          },
+          "Timbre::bright timbre": {
+            "defined_contents": 18,
+            "delta": 0.023029059517731376
+          },
+          "Timbre::hoarse timbre": {
+            "defined_contents": 18,
+            "delta": -0.12405242372407692
+          },
+          "Volume::loudly volume": {
+            "defined_contents": 18,
+            "delta": -0.058138489566210115
+          },
+          "Volume::quietly volume": {
+            "defined_contents": 18,
+            "delta": -0.10059961120586193
+          }
+        },
+        "scope": "common method-defined cells; partial sentences retained; no label dropping"
+      },
+      "common_complete_contents": {
+        "content_ids": [
+          "test:cal:00",
+          "test:cal:01",
+          "test:cal:02",
+          "test:cal:03",
+          "test:cal:04",
+          "test:cal:07",
+          "test:cal:08",
+          "test:cal:09",
+          "test:cal:10",
+          "test:cal:11",
+          "test:cal:12",
+          "test:cal:13",
+          "test:cal:14",
+          "test:cal:15",
+          "test:cal:16",
+          "test:cal:18"
+        ],
+        "count": 16,
+        "defined_cells": 192,
+        "excluded_content_ids": [
+          "test:cal:05",
+          "test:cal:06",
+          "test:cal:17",
+          "test:cal:19"
+        ],
+        "paired_macro_delta": -0.07238095177359406,
+        "scope": "conditional on all fixed attributes defined in both methods"
+      },
+      "direction": "parageo_r16 minus parageo_r8",
+      "metric": "within_family_margin",
+      "planned_attributes": [
+        "Emotion::angry emotion",
+        "Emotion::fearful emotion",
+        "Emotion::happy emotion",
+        "Emotion::sad emotion",
+        "Pace::fast pace",
+        "Pace::slow pace",
+        "Pitch::high pitch",
+        "Pitch::low pitch",
+        "Timbre::bright timbre",
+        "Timbre::hoarse timbre",
+        "Volume::loudly volume",
+        "Volume::quietly volume"
+      ],
+      "planned_source_contents": 20,
+      "primary_supplementary_comparison": false
+    },
+    "pca_r16": {
+      "common_cells_secondary": {
+        "bootstrap": {
+          "ci95": [
+            0.003718398597828356,
+            0.03568173261174857
+          ],
+          "defined_replicates": 10000,
+          "method": "paired content-cluster percentile bootstrap",
+          "missing_policy": "all fixed attributes required in every replicate; otherwise CI withheld",
+          "multiplicity": "one fixed supplementary comparison; remaining metrics diagnostic; original A endpoint unchanged",
+          "point": 0.019031375193553923,
+          "requested_replicates": 10000,
+          "resampled_source_contents": 20,
+          "scope": "conditional on fixed training fit, observed audio, and stated cohort",
+          "seed": 20261205,
+          "source_contents_with_any_defined_cell": 18,
+          "status": "computed_conditional_interval",
+          "undefined_replicates": 0,
+          "unit": "source sentence; all attributes and methods retained together"
+        },
+        "defined_cells": 214,
+        "paired_macro_delta": 0.019031375193553923,
+        "per_attribute": {
+          "Emotion::angry emotion": {
+            "defined_contents": 18,
+            "delta": -0.013033025001849318
+          },
+          "Emotion::fearful emotion": {
+            "defined_contents": 18,
+            "delta": 0.08152114773145483
+          },
+          "Emotion::happy emotion": {
+            "defined_contents": 18,
+            "delta": 0.06039529255193706
+          },
+          "Emotion::sad emotion": {
+            "defined_contents": 18,
+            "delta": 0.1043689225970395
+          },
+          "Pace::fast pace": {
+            "defined_contents": 18,
+            "delta": -0.14812640332200352
+          },
+          "Pace::slow pace": {
+            "defined_contents": 18,
+            "delta": -0.1896766735271743
+          },
+          "Pitch::high pitch": {
+            "defined_contents": 16,
+            "delta": -0.0029591544276355297
+          },
+          "Pitch::low pitch": {
+            "defined_contents": 18,
+            "delta": 0.09455995473832103
+          },
+          "Timbre::bright timbre": {
+            "defined_contents": 18,
+            "delta": 0.06501213906416764
+          },
+          "Timbre::hoarse timbre": {
+            "defined_contents": 18,
+            "delta": 0.040931684751505375
+          },
+          "Volume::loudly volume": {
+            "defined_contents": 18,
+            "delta": 0.033945094799030975
+          },
+          "Volume::quietly volume": {
+            "defined_contents": 18,
+            "delta": 0.10143752236785329
+          }
+        },
+        "scope": "common method-defined cells; partial sentences retained; no label dropping"
+      },
+      "common_complete_contents": {
+        "bootstrap": {
+          "ci95": [
+            0.003794414483900904,
+            0.03962905772709672
+          ],
+          "defined_replicates": 10000,
+          "method": "paired content-cluster percentile bootstrap",
+          "missing_policy": "all fixed attributes required in every replicate; otherwise CI withheld",
+          "multiplicity": "one fixed supplementary comparison; remaining metrics diagnostic; original A endpoint unchanged",
+          "point": 0.021429715210017908,
+          "requested_replicates": 10000,
+          "resampled_source_contents": 16,
+          "scope": "conditional on fixed training fit, observed audio, and stated cohort",
+          "seed": 20261205,
+          "source_contents_with_any_defined_cell": 16,
+          "status": "computed_conditional_interval",
+          "undefined_replicates": 0,
+          "unit": "source sentence; all attributes and methods retained together"
+        },
+        "content_ids": [
+          "test:cal:00",
+          "test:cal:01",
+          "test:cal:02",
+          "test:cal:03",
+          "test:cal:04",
+          "test:cal:07",
+          "test:cal:08",
+          "test:cal:09",
+          "test:cal:10",
+          "test:cal:11",
+          "test:cal:12",
+          "test:cal:13",
+          "test:cal:14",
+          "test:cal:15",
+          "test:cal:16",
+          "test:cal:18"
+        ],
+        "count": 16,
+        "defined_cells": 192,
+        "excluded_content_ids": [
+          "test:cal:05",
+          "test:cal:06",
+          "test:cal:17",
+          "test:cal:19"
+        ],
+        "paired_macro_delta": 0.021429715210017908,
+        "scope": "conditional on all fixed attributes defined in both methods"
+      },
+      "direction": "parageo_r16 minus pca_r16",
+      "metric": "within_family_margin",
+      "planned_attributes": [
+        "Emotion::angry emotion",
+        "Emotion::fearful emotion",
+        "Emotion::happy emotion",
+        "Emotion::sad emotion",
+        "Pace::fast pace",
+        "Pace::slow pace",
+        "Pitch::high pitch",
+        "Pitch::low pitch",
+        "Timbre::bright timbre",
+        "Timbre::hoarse timbre",
+        "Volume::loudly volume",
+        "Volume::quietly volume"
+      ],
+      "planned_source_contents": 20,
+      "primary_supplementary_comparison": true
+    },
+    "random_r16": {
+      "common_cells_secondary": {
+        "defined_cells": 214,
+        "paired_macro_delta": 0.10321944658212036,
+        "per_attribute": {
+          "Emotion::angry emotion": {
+            "defined_contents": 18,
+            "delta": 0.08864095123116257
+          },
+          "Emotion::fearful emotion": {
+            "defined_contents": 18,
+            "delta": 0.11573860650071172
+          },
+          "Emotion::happy emotion": {
+            "defined_contents": 18,
+            "delta": 0.06360320824166935
+          },
+          "Emotion::sad emotion": {
+            "defined_contents": 18,
+            "delta": 0.11266275574082248
+          },
+          "Pace::fast pace": {
+            "defined_contents": 18,
+            "delta": 0.22595920438329564
+          },
+          "Pace::slow pace": {
+            "defined_contents": 18,
+            "delta": 0.16907449295596333
+          },
+          "Pitch::high pitch": {
+            "defined_contents": 16,
+            "delta": 0.18270997611785816
+          },
+          "Pitch::low pitch": {
+            "defined_contents": 18,
+            "delta": 0.11507010022386376
+          },
+          "Timbre::bright timbre": {
+            "defined_contents": 18,
+            "delta": -0.12131051262369115
+          },
+          "Timbre::hoarse timbre": {
+            "defined_contents": 18,
+            "delta": 0.23927975273459634
+          },
+          "Volume::loudly volume": {
+            "defined_contents": 18,
+            "delta": -0.016618718883502373
+          },
+          "Volume::quietly volume": {
+            "defined_contents": 18,
+            "delta": 0.06382354236269455
+          }
+        },
+        "scope": "common method-defined cells; partial sentences retained; no label dropping"
+      },
+      "common_complete_contents": {
+        "content_ids": [
+          "test:cal:00",
+          "test:cal:01",
+          "test:cal:02",
+          "test:cal:03",
+          "test:cal:04",
+          "test:cal:07",
+          "test:cal:08",
+          "test:cal:09",
+          "test:cal:10",
+          "test:cal:11",
+          "test:cal:12",
+          "test:cal:13",
+          "test:cal:14",
+          "test:cal:15",
+          "test:cal:16",
+          "test:cal:18"
+        ],
+        "count": 16,
+        "defined_cells": 192,
+        "excluded_content_ids": [
+          "test:cal:05",
+          "test:cal:06",
+          "test:cal:17",
+          "test:cal:19"
+        ],
+        "paired_macro_delta": 0.1114971403866763,
+        "scope": "conditional on all fixed attributes defined in both methods"
+      },
+      "direction": "parageo_r16 minus random_r16",
+      "metric": "within_family_margin",
+      "planned_attributes": [
+        "Emotion::angry emotion",
+        "Emotion::fearful emotion",
+        "Emotion::happy emotion",
+        "Emotion::sad emotion",
+        "Pace::fast pace",
+        "Pace::slow pace",
+        "Pitch::high pitch",
+        "Pitch::low pitch",
+        "Timbre::bright timbre",
+        "Timbre::hoarse timbre",
+        "Volume::loudly volume",
+        "Volume::quietly volume"
+      ],
+      "planned_source_contents": 20,
+      "primary_supplementary_comparison": false
+    }
+  },
+  "planned_source_contents": 20,
+  "rank_policy": "rank 16 fixed; all other dimensions descriptive without test selection",
+  "schema": "parageo_direction_transfer_v1",
+  "supplementary_endpoint": "ParaGeo16 minus centered PCA16 train-to-test within-family margin on common complete contents",
+  "uncertainty_scope": "conditional on frozen training directions/bases and observed generated audio"
+}

@@ -1,0 +1,249 @@
+{
+  "comparisons": {
+    "Pace:PG-N_pca": {
+      "mean": -0.004937798423533579,
+      "ci95": [
+        -0.055373774820522415,
+        0.044013706262572214
+      ],
+      "bonferroni_family95": [
+        -0.07340660404285441,
+        0.06078721966307548
+      ],
+      "sentences": 20,
+      "repeats": 10000,
+      "seed": 20261214,
+      "sentence_values": {
+        "test:cal:00": -0.07374936469969351,
+        "test:cal:01": -0.017498421018548038,
+        "test:cal:02": 0.04724682790531198,
+        "test:cal:03": -0.15390346103359398,
+        "test:cal:04": -0.21670182346111577,
+        "test:cal:05": 0.0814116629646201,
+        "test:cal:06": 0.0638307892729143,
+        "test:cal:07": -0.021947096778612618,
+        "test:cal:08": -0.01035940242191391,
+        "test:cal:09": -0.03507280468337981,
+        "test:cal:10": -0.11702283240972322,
+        "test:cal:11": 0.19342550158527627,
+        "test:cal:12": 0.09452104301737796,
+        "test:cal:13": 0.05272270084918407,
+        "test:cal:14": 0.11193527985341356,
+        "test:cal:15": -0.19479103096758066,
+        "test:cal:16": 0.05990059990631036,
+        "test:cal:17": -0.11530120572661995,
+        "test:cal:18": 0.17915198203267546,
+        "test:cal:19": -0.026554912656974183
+      },
+      "excluded_contents": {},
+      "planned_contents": 20,
+      "support": "both family attributes and all three arms valid"
+    },
+    "Pace:PG-N_full": {
+      "mean": -0.02706466327069194,
+      "ci95": [
+        -0.07807612324834277,
+        0.023299222325361458
+      ],
+      "bonferroni_family95": [
+        -0.09499808407264315,
+        0.03827942273657347
+      ],
+      "sentences": 20,
+      "repeats": 10000,
+      "seed": 20261214,
+      "sentence_values": {
+        "test:cal:00": 0.051601613351008435,
+        "test:cal:01": -0.05322790300962055,
+        "test:cal:02": 0.04724682790531198,
+        "test:cal:03": -0.15390346103359398,
+        "test:cal:04": -0.09393355315575036,
+        "test:cal:05": -0.25868853374065137,
+        "test:cal:06": 0.09652216890434018,
+        "test:cal:07": -0.0910222660190213,
+        "test:cal:08": 0.08964014078642657,
+        "test:cal:09": -0.05561281755511216,
+        "test:cal:10": -0.13737447896647526,
+        "test:cal:11": -0.04415360876171481,
+        "test:cal:12": 0.16847060689531057,
+        "test:cal:13": 0.06173195360052319,
+        "test:cal:14": 0.08710748463048312,
+        "test:cal:15": -0.2658485991255377,
+        "test:cal:16": 0.016493974277113743,
+        "test:cal:17": -0.0613637220830221,
+        "test:cal:18": 0.08957599101633773,
+        "test:cal:19": -0.03455508333019475
+      },
+      "excluded_contents": {},
+      "planned_contents": 20,
+      "support": "both family attributes and all three arms valid"
+    },
+    "Pitch:PG-N_pca": {
+      "mean": 0.008808745419616005,
+      "ci95": [
+        -0.006281750588656455,
+        0.02700606800632138
+      ],
+      "bonferroni_family95": [
+        -0.010349512786870154,
+        0.034320923159996554
+      ],
+      "sentences": 20,
+      "repeats": 10000,
+      "seed": 20261214,
+      "sentence_values": {
+        "test:cal:00": 4.440892098500626e-16,
+        "test:cal:01": 0.04765595396013689,
+        "test:cal:02": 0.008664339756998984,
+        "test:cal:03": -0.049097925289662836,
+        "test:cal:04": 0.002888113252333291,
+        "test:cal:05": 0.011552453009332275,
+        "test:cal:06": 0.0,
+        "test:cal:07": 0.004330084581858795,
+        "test:cal:08": -0.02599301927099784,
+        "test:cal:09": 0.02599301927099784,
+        "test:cal:10": 0.017328679513998857,
+        "test:cal:11": -0.007222368427473036,
+        "test:cal:12": 0.0,
+        "test:cal:13": 0.023104906018664995,
+        "test:cal:14": -0.04043358553266341,
+        "test:cal:15": 0.05487415179432942,
+        "test:cal:16": -0.020216792766331704,
+        "test:cal:17": 0.0,
+        "test:cal:18": 0.1371874647824627,
+        "test:cal:19": -0.014440566261665566
+      },
+      "excluded_contents": {},
+      "planned_contents": 20,
+      "support": "both family attributes and all three arms valid"
+    },
+    "Pitch:PG-N_full": {
+      "mean": 0.0007947524668123984,
+      "ci95": [
+        -0.020940373309849845,
+        0.023033224511516747
+      ],
+      "bonferroni_family95": [
+        -0.027604428109484304,
+        0.0309036459174681
+      ],
+      "sentences": 20,
+      "repeats": 10000,
+      "seed": 20261214,
+      "sentence_values": {
+        "test:cal:00": -0.004334255175139745,
+        "test:cal:01": 0.0014461419228073424,
+        "test:cal:02": 0.020216792766331704,
+        "test:cal:03": -0.10685184918455004,
+        "test:cal:04": -0.025993019270998285,
+        "test:cal:05": 0.014440566261665122,
+        "test:cal:06": 0.0,
+        "test:cal:07": 0.02310490601866455,
+        "test:cal:08": -0.028881132523331132,
+        "test:cal:09": 0.02599301927099784,
+        "test:cal:10": -0.014440566261665566,
+        "test:cal:11": -0.007222368427473036,
+        "test:cal:12": 0.03465735902799727,
+        "test:cal:13": -0.017328679513998413,
+        "test:cal:14": -0.015882537591191515,
+        "test:cal:15": 0.05776226504666271,
+        "test:cal:16": -0.008664339756999428,
+        "test:cal:17": 0.025993019270998285,
+        "test:cal:18": 0.1371874647824627,
+        "test:cal:19": -0.09530773732699238
+      },
+      "excluded_contents": {},
+      "planned_contents": 20,
+      "support": "both family attributes and all three arms valid"
+    },
+    "Volume:PG-N_pca": {
+      "mean": 0.2942003590543011,
+      "ci95": [
+        -0.1267184810462196,
+        0.8149463239635205
+      ],
+      "bonferroni_family95": [
+        -0.24641535048238475,
+        1.024152567734457
+      ],
+      "sentences": 20,
+      "repeats": 10000,
+      "seed": 20261214,
+      "sentence_values": {
+        "test:cal:00": -0.4069577810498597,
+        "test:cal:01": 0.535178291659685,
+        "test:cal:02": 1.022551721197173,
+        "test:cal:03": 0.8928859370940536,
+        "test:cal:04": 0.5818534460467788,
+        "test:cal:05": 0.0013596917462539437,
+        "test:cal:06": 0.3110111841549923,
+        "test:cal:07": -0.2048521899867719,
+        "test:cal:08": -0.2535705763635203,
+        "test:cal:09": 0.08288688530431187,
+        "test:cal:10": -0.3561027349044945,
+        "test:cal:11": 0.023971461164908447,
+        "test:cal:12": 0.04700747760997359,
+        "test:cal:13": 0.3541538335044496,
+        "test:cal:14": 3.9349516609421062,
+        "test:cal:15": -1.7019919194778765,
+        "test:cal:16": -0.38015931996572405,
+        "test:cal:17": 0.09339176183859266,
+        "test:cal:18": 1.4436949236763006,
+        "test:cal:19": -0.13725657310531147
+      },
+      "excluded_contents": {},
+      "planned_contents": 20,
+      "support": "both family attributes and all three arms valid"
+    },
+    "Volume:PG-N_full": {
+      "mean": 0.04849664809083558,
+      "ci95": [
+        -0.28130600352303564,
+        0.37782705279566803
+      ],
+      "bonferroni_family95": [
+        -0.3834104895409349,
+        0.48684671491068143
+      ],
+      "sentences": 20,
+      "repeats": 10000,
+      "seed": 20261214,
+      "sentence_values": {
+        "test:cal:00": -0.5665564010736173,
+        "test:cal:01": 0.6857338228089631,
+        "test:cal:02": 1.420505346011419,
+        "test:cal:03": 0.27357723676699486,
+        "test:cal:04": 0.5818534460467788,
+        "test:cal:05": -0.02625422100514463,
+        "test:cal:06": -0.9929675766035508,
+        "test:cal:07": -0.12571545933115758,
+        "test:cal:08": -0.1139084669270769,
+        "test:cal:09": 0.08288688530431187,
+        "test:cal:10": 0.8737506266973227,
+        "test:cal:11": 0.005131230282620081,
+        "test:cal:12": 0.2030984286740427,
+        "test:cal:13": -0.21275746430693054,
+        "test:cal:14": 0.7308347114497789,
+        "test:cal:15": -1.1883739929442498,
+        "test:cal:16": -0.7356178387278316,
+        "test:cal:17": -1.1059007701199874,
+        "test:cal:18": 1.4809454200201309,
+        "test:cal:19": -0.3003320012061046
+      },
+      "excluded_contents": {},
+      "planned_contents": 20,
+      "support": "both family attributes and all three arms valid"
+    }
+  },
+  "inputs": {
+    "b2/test/N_0.5/acoustics/records.jsonl": "146cc26f8e6e14db8e4f1185e4427ee388c9e36be1ef61385c81b278ea570fbe",
+    "b2/test/N_parageo_0.5/acoustics/records.jsonl": "bf95c08d746c8d688b7718a10c28d88ddb680e861f10e947d335a22b982b291d",
+    "b2/test/N_pca_0.5/acoustics/records.jsonl": "f1a08b6d938c614e67d8cf28449952cc6f2c937f65886f114f55f52fa696e2f5",
+    "b2/test/N_full_0.5/acoustics/records.jsonl": "fc0275197f551be2f92846455e408848da23905e78520d2310f529d120c76e66"
+  },
+  "alpha": 0.5,
+  "diagnostic_only": false,
+  "multiple_comparisons": "six fixed comparisons; Bonferroni-adjusted percentile bootstrap intervals",
+  "interpretation": "conditional on common complete family support, fixed training fit and generated audio; positive means stronger target-oriented change, not naturalness or optimality",
+  "protocol_status": "analysis implementation frozen before B2 test generation; parent test contents previously exposed"
+}

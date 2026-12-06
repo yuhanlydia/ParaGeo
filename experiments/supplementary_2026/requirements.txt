@@ -1,0 +1,3 @@
+# CPU supplementary analysis and tests; install project via pip install -e '.[dev]'.
+threadpoolctl>=3.1
+scipy>=1.10

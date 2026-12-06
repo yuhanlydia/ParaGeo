@@ -1,0 +1,835 @@
+{
+  "alpha": 0.5,
+  "planned_per_arm": 120,
+  "arms": {
+    "N": {
+      "planned": 120,
+      "generation_status": {
+        "complete": 120
+      },
+      "asr_status": {
+        "complete": 120
+      },
+      "acoustics_status": {
+        "complete": 120
+      },
+      "normalized_wer_valid_cells": 120,
+      "normalized_wer": {
+        "mean": 0.14824074074074073,
+        "ci95": [
+          0.04101736111111111,
+          0.29181597222222205
+        ],
+        "sentences": 20,
+        "requested_replicates": 10000,
+        "defined_replicates": 10000,
+        "seed": 20261211,
+        "unit": "source sentence"
+      },
+      "metrics": {
+        "Pace": {
+          "mean": 4.374349206349207,
+          "ci95": [
+            3.897737868480726,
+            4.944703854875284
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261220,
+          "unit": "source sentence",
+          "defined_cells": 40
+        },
+        "Pitch": {
+          "mean": 226.41037354558915,
+          "ci95": [
+            221.20060559957474,
+            232.0035274849841
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261221,
+          "unit": "source sentence",
+          "defined_cells": 40
+        },
+        "Volume": {
+          "mean": -25.92868428636038,
+          "ci95": [
+            -26.645448033488982,
+            -25.172717498687906
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261222,
+          "unit": "source sentence",
+          "defined_cells": 40
+        }
+      }
+    },
+    "N_parageo": {
+      "planned": 120,
+      "generation_status": {
+        "complete": 120
+      },
+      "asr_status": {
+        "complete": 120
+      },
+      "acoustics_status": {
+        "complete": 120
+      },
+      "normalized_wer_valid_cells": 120,
+      "normalized_wer": {
+        "mean": 0.08576388888888889,
+        "ci95": [
+          0.017569444444444447,
+          0.19826562499999997
+        ],
+        "sentences": 20,
+        "requested_replicates": 10000,
+        "defined_replicates": 10000,
+        "seed": 20261212,
+        "unit": "source sentence"
+      },
+      "metrics": {
+        "Pace": {
+          "mean": 4.138376417233561,
+          "ci95": [
+            3.7770086167800447,
+            4.530213151927438
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261221,
+          "unit": "source sentence",
+          "defined_cells": 40
+        },
+        "Pitch": {
+          "mean": 226.34902953633627,
+          "ci95": [
+            222.58257810556955,
+            230.21806630334248
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261222,
+          "unit": "source sentence",
+          "defined_cells": 40
+        },
+        "Volume": {
+          "mean": -26.005144054394037,
+          "ci95": [
+            -26.794987551554225,
+            -25.25347718505368
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261223,
+          "unit": "source sentence",
+          "defined_cells": 40
+        }
+      }
+    },
+    "N_pca": {
+      "planned": 120,
+      "generation_status": {
+        "complete": 120
+      },
+      "asr_status": {
+        "complete": 120
+      },
+      "acoustics_status": {
+        "complete": 120
+      },
+      "normalized_wer_valid_cells": 120,
+      "normalized_wer": {
+        "mean": 0.058657407407407415,
+        "ci95": [
+          0.013609953703703706,
+          0.1272222222222222
+        ],
+        "sentences": 20,
+        "requested_replicates": 10000,
+        "defined_replicates": 10000,
+        "seed": 20261213,
+        "unit": "source sentence"
+      },
+      "metrics": {
+        "Pace": {
+          "mean": 4.1938140589569155,
+          "ci95": [
+            3.9148770975056686,
+            4.466394557823128
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261222,
+          "unit": "source sentence",
+          "defined_cells": 40
+        },
+        "Pitch": {
+          "mean": 227.24464409756038,
+          "ci95": [
+            223.44036627468185,
+            231.15375683317654
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261223,
+          "unit": "source sentence",
+          "defined_cells": 40
+        },
+        "Volume": {
+          "mean": -25.829600947883126,
+          "ci95": [
+            -26.425957098269063,
+            -25.18984024329649
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261224,
+          "unit": "source sentence",
+          "defined_cells": 40
+        }
+      }
+    },
+    "N_full": {
+      "planned": 120,
+      "generation_status": {
+        "complete": 120
+      },
+      "asr_status": {
+        "complete": 120
+      },
+      "acoustics_status": {
+        "complete": 120
+      },
+      "normalized_wer_valid_cells": 120,
+      "normalized_wer": {
+        "mean": 0.09810185185185186,
+        "ci95": [
+          0.021064814814814814,
+          0.22722222222222216
+        ],
+        "sentences": 20,
+        "requested_replicates": 10000,
+        "defined_replicates": 10000,
+        "seed": 20261214,
+        "unit": "source sentence"
+      },
+      "metrics": {
+        "Pace": {
+          "mean": 4.427464852607709,
+          "ci95": [
+            3.9729197278911563,
+            5.029746938775512
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261223,
+          "unit": "source sentence",
+          "defined_cells": 40
+        },
+        "Pitch": {
+          "mean": 226.47557350213233,
+          "ci95": [
+            222.0829149870577,
+            230.86427239616367
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261224,
+          "unit": "source sentence",
+          "defined_cells": 40
+        },
+        "Volume": {
+          "mean": -26.00975920560513,
+          "ci95": [
+            -26.701985677017966,
+            -25.235639321638562
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261225,
+          "unit": "source sentence",
+          "defined_cells": 40
+        }
+      }
+    },
+    "N_random": {
+      "planned": 120,
+      "generation_status": {
+        "complete": 120
+      },
+      "asr_status": {
+        "complete": 120
+      },
+      "acoustics_status": {
+        "complete": 120
+      },
+      "normalized_wer_valid_cells": 120,
+      "normalized_wer": {
+        "mean": 0.1063888888888889,
+        "ci95": [
+          0.018333333333333333,
+          0.24556249999999988
+        ],
+        "sentences": 20,
+        "requested_replicates": 10000,
+        "defined_replicates": 10000,
+        "seed": 20261215,
+        "unit": "source sentence"
+      },
+      "metrics": {
+        "Pace": {
+          "mean": 4.262312925170068,
+          "ci95": [
+            3.8373877551020414,
+            4.822501587301587
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261224,
+          "unit": "source sentence",
+          "defined_cells": 40
+        },
+        "Pitch": {
+          "mean": 226.46269492283372,
+          "ci95": [
+            221.61149368542252,
+            231.9448729744292
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261225,
+          "unit": "source sentence",
+          "defined_cells": 40
+        },
+        "Volume": {
+          "mean": -26.15249213300721,
+          "ci95": [
+            -26.89899289464514,
+            -25.35204029065147
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261226,
+          "unit": "source sentence",
+          "defined_cells": 40
+        }
+      }
+    },
+    "P": {
+      "planned": 120,
+      "generation_status": {
+        "complete": 120
+      },
+      "asr_status": {
+        "complete": 120
+      },
+      "acoustics_status": {
+        "complete": 120
+      },
+      "normalized_wer_valid_cells": 120,
+      "normalized_wer": {
+        "mean": 0.06395622895622896,
+        "ci95": [
+          0.019234006734006735,
+          0.13228829966329955
+        ],
+        "sentences": 20,
+        "requested_replicates": 10000,
+        "defined_replicates": 10000,
+        "seed": 20261216,
+        "unit": "source sentence"
+      },
+      "metrics": {
+        "Pace": {
+          "mean": 5.7890249433106575,
+          "ci95": [
+            5.317369614512471,
+            6.312932426303855
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261225,
+          "unit": "source sentence",
+          "defined_cells": 40
+        },
+        "Pitch": {
+          "mean": 234.10059687161305,
+          "ci95": [
+            228.97625480054336,
+            239.55905603072952
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261226,
+          "unit": "source sentence",
+          "defined_cells": 40
+        },
+        "Volume": {
+          "mean": -26.80989295965938,
+          "ci95": [
+            -27.623953297858712,
+            -26.014056704984228
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261227,
+          "unit": "source sentence",
+          "defined_cells": 40
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "N_parageo": {
+      "Pace": {
+        "oriented_delta_vs_N": {
+          "mean": 0.06457804772320284,
+          "ci95": [
+            0.015465584421431911,
+            0.12122100144761598
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261300,
+          "unit": "source sentence"
+        },
+        "absolute_distance_to_P_reference": {
+          "mean": 0.431290961101875,
+          "ci95": [
+            0.33949761538382484,
+            0.5337479860482262
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261310,
+          "unit": "source sentence"
+        },
+        "metric": "duration_s"
+      },
+      "Pitch": {
+        "oriented_delta_vs_N": {
+          "mean": 0.0066430775396942865,
+          "ci95": [
+            -0.016030617271705,
+            0.027509800052632972
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261301,
+          "unit": "source sentence"
+        },
+        "absolute_distance_to_P_reference": {
+          "mean": 0.07119240872933916,
+          "ci95": [
+            0.0546582731542284,
+            0.08917060614385822
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261311,
+          "unit": "source sentence"
+        },
+        "metric": "f0_hz_median"
+      },
+      "Volume": {
+        "oriented_delta_vs_N": {
+          "mean": 0.12419500151895883,
+          "ci95": [
+            -0.2818418719228949,
+            0.5590868935394706
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261302,
+          "unit": "source sentence"
+        },
+        "absolute_distance_to_P_reference": {
+          "mean": 3.1318899797154076,
+          "ci95": [
+            2.258018341777995,
+            4.120870425485106
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261312,
+          "unit": "source sentence"
+        },
+        "metric": "rms_dbfs"
+      }
+    },
+    "N_pca": {
+      "Pace": {
+        "oriented_delta_vs_N": {
+          "mean": 0.06951584614673645,
+          "ci95": [
+            -0.003407976858433145,
+            0.13957544746773162
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261300,
+          "unit": "source sentence"
+        },
+        "absolute_distance_to_P_reference": {
+          "mean": 0.40585288937472513,
+          "ci95": [
+            0.3342325255868595,
+            0.48455643181135033
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261310,
+          "unit": "source sentence"
+        },
+        "metric": "duration_s"
+      },
+      "Pitch": {
+        "oriented_delta_vs_N": {
+          "mean": -0.0021656678799217175,
+          "ci95": [
+            -0.020432879936096594,
+            0.014873991779179632
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261301,
+          "unit": "source sentence"
+        },
+        "absolute_distance_to_P_reference": {
+          "mean": 0.08043416260714109,
+          "ci95": [
+            0.06245416794170165,
+            0.0987734732297922
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261311,
+          "unit": "source sentence"
+        },
+        "metric": "f0_hz_median"
+      },
+      "Volume": {
+        "oriented_delta_vs_N": {
+          "mean": -0.17000535753534224,
+          "ci95": [
+            -0.7579139694687296,
+            0.3894245700326439
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261302,
+          "unit": "source sentence"
+        },
+        "absolute_distance_to_P_reference": {
+          "mean": 3.0569972349084535,
+          "ci95": [
+            2.1691353995210014,
+            4.057433436370884
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261312,
+          "unit": "source sentence"
+        },
+        "metric": "rms_dbfs"
+      }
+    },
+    "N_full": {
+      "Pace": {
+        "oriented_delta_vs_N": {
+          "mean": 0.0916427109938948,
+          "ci95": [
+            0.03887957021651064,
+            0.14701836208989683
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261300,
+          "unit": "source sentence"
+        },
+        "absolute_distance_to_P_reference": {
+          "mean": 0.42000205447078376,
+          "ci95": [
+            0.34927568577467927,
+            0.4941346197118043
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261310,
+          "unit": "source sentence"
+        },
+        "metric": "duration_s"
+      },
+      "Pitch": {
+        "oriented_delta_vs_N": {
+          "mean": 0.005848325072881888,
+          "ci95": [
+            -0.01371992335341614,
+            0.025125547867176808
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261301,
+          "unit": "source sentence"
+        },
+        "absolute_distance_to_P_reference": {
+          "mean": 0.07530744879149309,
+          "ci95": [
+            0.05559597157948757,
+            0.09610082677838744
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261311,
+          "unit": "source sentence"
+        },
+        "metric": "f0_hz_median"
+      },
+      "Volume": {
+        "oriented_delta_vs_N": {
+          "mean": 0.07569835342812326,
+          "ci95": [
+            -0.44838578105651855,
+            0.6358467746405546
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261302,
+          "unit": "source sentence"
+        },
+        "absolute_distance_to_P_reference": {
+          "mean": 3.146631308481389,
+          "ci95": [
+            2.2476434565469035,
+            4.152865853399472
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261312,
+          "unit": "source sentence"
+        },
+        "metric": "rms_dbfs"
+      }
+    },
+    "N_random": {
+      "Pace": {
+        "oriented_delta_vs_N": {
+          "mean": 0.06803463747439012,
+          "ci95": [
+            0.027449233394135956,
+            0.11269632449865337
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261300,
+          "unit": "source sentence"
+        },
+        "absolute_distance_to_P_reference": {
+          "mean": 0.43595739014607277,
+          "ci95": [
+            0.3589108668985576,
+            0.5223440659810152
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261310,
+          "unit": "source sentence"
+        },
+        "metric": "duration_s"
+      },
+      "Pitch": {
+        "oriented_delta_vs_N": {
+          "mean": 0.0035380429989401384,
+          "ci95": [
+            -0.0124914026108367,
+            0.020000502280144588
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261301,
+          "unit": "source sentence"
+        },
+        "absolute_distance_to_P_reference": {
+          "mean": 0.07559688570397913,
+          "ci95": [
+            0.06079540955060405,
+            0.09140941002533484
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261311,
+          "unit": "source sentence"
+        },
+        "metric": "f0_hz_median"
+      },
+      "Volume": {
+        "oriented_delta_vs_N": {
+          "mean": -0.017807638863505205,
+          "ci95": [
+            -0.48112472676013185,
+            0.4351618997195046
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261302,
+          "unit": "source sentence"
+        },
+        "absolute_distance_to_P_reference": {
+          "mean": 3.0491735920027025,
+          "ci95": [
+            2.2220304750207087,
+            3.9749479301296597
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261312,
+          "unit": "source sentence"
+        },
+        "metric": "rms_dbfs"
+      }
+    },
+    "P": {
+      "Pace": {
+        "oriented_delta_vs_N": {
+          "mean": 0.3948033290223064,
+          "ci95": [
+            0.25596310103182024,
+            0.5231221012157518
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261300,
+          "unit": "source sentence"
+        },
+        "absolute_distance_to_P_reference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261310,
+          "unit": "source sentence"
+        },
+        "metric": "duration_s"
+      },
+      "Pitch": {
+        "oriented_delta_vs_N": {
+          "mean": 0.05097561596300735,
+          "ci95": [
+            0.029024152781113765,
+            0.07140870964200953
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261301,
+          "unit": "source sentence"
+        },
+        "absolute_distance_to_P_reference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261311,
+          "unit": "source sentence"
+        },
+        "metric": "f0_hz_median"
+      },
+      "Volume": {
+        "oriented_delta_vs_N": {
+          "mean": 2.1511036154094727,
+          "ci95": [
+            1.0922839026775442,
+            3.198651943987434
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261302,
+          "unit": "source sentence"
+        },
+        "absolute_distance_to_P_reference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "sentences": 20,
+          "requested_replicates": 10000,
+          "defined_replicates": 10000,
+          "seed": 20261312,
+          "unit": "source sentence"
+        },
+        "metric": "rms_dbfs"
+      }
+    }
+  },
+  "input_sha256": {
+    "b2/test/N_0.5/asr/records.jsonl": "f12cba098ef32376e0a287ff07fbbcef7433fafe682ad5825802c9202ebd241b",
+    "b2/test/N_0.5/acoustics/records.jsonl": "146cc26f8e6e14db8e4f1185e4427ee388c9e36be1ef61385c81b278ea570fbe",
+    "b2/test/N_parageo_0.5/asr/records.jsonl": "02cda4671e8caa8e65f0f1bf774a123b52fba80271538d7bf7ebe9a4a9edae59",
+    "b2/test/N_parageo_0.5/acoustics/records.jsonl": "bf95c08d746c8d688b7718a10c28d88ddb680e861f10e947d335a22b982b291d",
+    "b2/test/N_pca_0.5/asr/records.jsonl": "f9d4b24c0d4478db71aa6c9b925137b5e1b713b382f712a341ed74c704666a3a",
+    "b2/test/N_pca_0.5/acoustics/records.jsonl": "f1a08b6d938c614e67d8cf28449952cc6f2c937f65886f114f55f52fa696e2f5",
+    "b2/test/N_full_0.5/asr/records.jsonl": "3dd242ad2468dd6998296d7651bb2b199a3f490dee0813331d82c634294be1f1",
+    "b2/test/N_full_0.5/acoustics/records.jsonl": "fc0275197f551be2f92846455e408848da23905e78520d2310f529d120c76e66",
+    "b2/test/N_random_0.5/asr/records.jsonl": "a6eb9a2935168c0f1a2c6f662699362664c109fe047c82f5b83ae123a3c74c3f",
+    "b2/test/N_random_0.5/acoustics/records.jsonl": "8e3f1e1a09fd80bf88fd72613a64fc366f9fe584149dd0458717eabc8a30a14c",
+    "b2/test/P_0.5/asr/records.jsonl": "c3c8ea5c9d92c949616cc20a6ca75f100f027f89402deefa00b6a398fa76a831",
+    "b2/test/P_0.5/acoustics/records.jsonl": "19a65fd6625b09fdba0a9b68cfa24fd4f7458dce742eef8af855497ff49287d4"
+  },
+  "interpretation": "objective WAV ASR and acoustic outcomes only; no naturalness or emotion claim",
+  "unit": "source sentence; all planned cells and failures retained"
+}
